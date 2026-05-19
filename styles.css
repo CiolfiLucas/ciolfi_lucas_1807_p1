@@ -1,0 +1,64 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.titulo h1{
+    font-size: 72px;
+    letter-spacing: normal;   
+}
+
+.etiqueta-autor{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+    justify-items: auto;
+    gap: 20px;
+}
+
+.etiqueta-autor span{
+    color: green;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.etiqueta-autor h3{
+    color: grey;
+}
+
+.titulo h2{
+    color: #8f8f8f;
+    font-weight: 200;
+    font-size: 24px;
+}
+
+.img-heinze{
+     align-items: self-start;
+    align-self: self-start;
+    align-content: center;
+}
+
+.btn-leer-mas{
+    background-color: orangered;
+    color: rgb(241, 241, 241);
+    max-width: 120px;
+    border: 1px;
+    border-color: rgb(65, 65, 65);
+    font-weight: 600;
+    padding: 5px;
+    border-radius: 2px;
+    align-items: center;
+    align-self: center;
+    align-content: center;
+    text-decoration: none;
+}
+
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .img-heinze {
+    max-width: 1000px;
+    max-height: 500px;   
+}
+}
